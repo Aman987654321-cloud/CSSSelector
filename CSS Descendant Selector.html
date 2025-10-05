@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Descendant Selector</title>
+<style>
+    /* It's targets element that are nested inside another element at any level. it's apply when p inside div. this is not required direct parent its apply anywoay */
+div p {
+    color: red;
+}
+</style>
+</head>
+<body>
+    <div>
+        <p>This is a paragraph inside a div.</p>
+        <span>This is a span inside a div.</span>
+        <article>
+            <p>This is a paragraph inside an article.</p>
+            <span>This is a span inside an article.</span>
+        </article>
+    </div>
+
+</body>
+</html>

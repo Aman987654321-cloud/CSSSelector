@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Genral Sibling Selector</title>
+<style>
+    /* select all element that are siblings of a specified element using ~ symbol. */
+    h2 ~ p {
+        color: green;
+        font-size: 20px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+    }
+</style>
+</head>
+<body>
+    <div>
+    <h2>This is a heading element</h2>
+    <p>This paragraph is a general sibling of the heading element above.</p>
+    <div>
+        <article>
+ <h2> <p>This is a paragraph</p>
+ </h2>
+        </article>
+
+</div>    
+</body>
+</html>

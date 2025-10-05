@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Adjacent Sibling selector</title>
+<style>
+    /* Select the element that immediately follows next element using + symbol */
+    h2 + p {
+        color: blue;
+        font-size: 20px;
+        text-align: center;
+        font-family: Arial, sans-serif;
+    }
+</style>
+</head>
+<body>
+    <h2>This is a heading element</h2>
+    <p>This paragraph is the adjacent sibling of the heading element above.</p>
+    <p>This paragraph is not an adjacent sibling and will not be styled by the CSS rule.</p>
+    
+</body>
+</html>
